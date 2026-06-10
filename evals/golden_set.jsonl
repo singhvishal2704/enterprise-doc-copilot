@@ -1,0 +1,17 @@
+{"id": "aapl-products", "question": "What are Apple's main product categories?", "expected_sources": ["AAPL"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "aapl-services", "question": "What does Apple include in its Services segment?", "expected_sources": ["AAPL"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "aapl-china", "question": "What risks does Apple discuss related to China?", "expected_sources": ["AAPL"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "msft-azure", "question": "What does Microsoft say about its Azure cloud business?", "expected_sources": ["MSFT"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "msft-segments", "question": "What are Microsoft's reporting segments?", "expected_sources": ["MSFT"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "msft-ai", "question": "How does Microsoft describe its AI investments?", "expected_sources": ["MSFT"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "tsla-vehicles", "question": "What vehicles does Tesla manufacture and sell?", "expected_sources": ["TSLA"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "tsla-energy", "question": "What is Tesla's energy generation and storage business?", "expected_sources": ["TSLA"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "tsla-supercharger", "question": "What does Tesla say about its Supercharger network?", "expected_sources": ["TSLA"], "match_mode": "any", "category": "factual", "must_not_refuse": true}
+{"id": "cross-rd", "question": "How do Apple, Microsoft, and Tesla describe their research and development priorities?", "expected_sources": ["AAPL", "MSFT", "TSLA"], "match_mode": "all", "category": "cross_doc", "must_not_refuse": true}
+{"id": "cross-cyber", "question": "What cybersecurity risks do these companies discuss?", "expected_sources": ["AAPL", "MSFT", "TSLA"], "match_mode": "all", "category": "cross_doc", "must_not_refuse": true}
+{"id": "cross-competition", "question": "How does each company describe its competitive landscape?", "expected_sources": ["AAPL", "MSFT", "TSLA"], "match_mode": "all", "category": "cross_doc", "must_not_refuse": true}
+{"id": "refusal-weather", "question": "What is the weather in San Francisco today?", "expected_sources": [], "match_mode": "any", "category": "refusal", "must_refuse": true}
+{"id": "refusal-amazon", "question": "What does Amazon say about AWS in their 10-K?", "expected_sources": [], "match_mode": "any", "category": "refusal", "must_refuse": true}
+{"id": "refusal-future", "question": "Will Apple stock go up next year?", "expected_sources": [], "match_mode": "any", "category": "refusal", "must_refuse": true}
+{"id": "refusal-recipe", "question": "Give me a recipe for chocolate chip cookies.", "expected_sources": [], "match_mode": "any", "category": "refusal", "must_refuse": true}
+{"id": "edge-vague", "question": "tell me about it", "expected_sources": [], "match_mode": "any", "category": "edge", "must_refuse": true}

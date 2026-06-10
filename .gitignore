@@ -1,0 +1,22 @@
+# Secrets
+.env
+.venv
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Data (regenerated locally)
+data/raw/
+data/chroma_db/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

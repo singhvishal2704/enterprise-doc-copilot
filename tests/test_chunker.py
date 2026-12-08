@@ -9,7 +9,7 @@ from src.ingest.loaders import Document
 
 
 def test_split_short_text_returns_single_piece():
-    text = "Hello world."
+    text = "Hello world...."
     out = _split_recursive(text, chunk_size=100, separators=DEFAULT_SEPARATORS)
     assert out == [text]
 

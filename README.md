@@ -6,7 +6,7 @@ enterprise documents like SEC filings.
 ## Stack
 
 - **Embeddings:** `BAAI/bge-base-en-v1.5` (local, via `sentence-transformers`)
-- **Vector DB:** Chroma (local persistent)
+- **Vector DB:** Chroma (local persistent storage)
 - **LLM:** Llama 3.3 70B via [Groq](https://console.groq.com) (free)
 - **UI:** Streamlit
 
